@@ -17,9 +17,9 @@
     "test:frontend": "pnpm --filter ./frontend test:run"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.5",
-    "concurrently": "^10.0.6",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
     "typescript": "^5.9.3"
   },
   "engines": {
